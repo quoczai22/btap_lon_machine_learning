@@ -139,7 +139,7 @@ Bằng chứng nghiệm thu clustering và classification được kiểm tra th
 
 ## Quy ước artifact
 
-- `reports/figures/eda/`: hình khám phá dữ liệu (01..07).
+- `reports/figures/eda/`: hình khám phá dữ liệu (01..08).
 - `reports/figures/classification/`: Confusion Matrix và hình so sánh độ đo test.
 - `reports/figures/clustering/`: Elbow, Silhouette và PCA.
 - `reports/metrics/classification/` và `reports/metrics/clustering/`: CSV kết quả phân lớp và phân cụm.
@@ -163,7 +163,7 @@ Các mô hình dùng `random_state=42` để tái tạo kết quả. Dữ liệu
 | Thành viên | Nhiệm vụ | Sản phẩm |
 |---|---|---|
 | Trịnh Hữu Kiến Quốc (nhóm trưởng) | Nghiệm thu và chốt báo cáo | Rà soát, kiểm thử lại, sửa lỗi tích hợp, đối chiếu số liệu và biểu đồ, chốt báo cáo |
-| Đào Sỹ Luân | EDA và khảo sát dữ liệu | `notebooks/EDA.ipynb`, biểu đồ trong `reports/figures/eda/` |
+| Đào Sỹ Luận | EDA và khảo sát dữ liệu | `notebooks/EDA.ipynb`, biểu đồ trong `reports/figures/eda/` |
 | Nguyễn Tấn Kỳ | Tiền xử lý dữ liệu | `src/data_loader.py`, `src/preprocessor.py`, `src/prepare_classification_data.py` |
 | Đoàn Tô Gia Bảo | Phân lớp | `src/classification.py`, `src/experiments.py`, `reports/metrics/classification/` |
 | Phạm Khắc Tùng | Gom cụm | `src/clustering.py`, `reports/metrics/clustering/`, `reports/figures/clustering/` |
